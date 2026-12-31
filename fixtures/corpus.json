@@ -1,0 +1,2840 @@
+{
+  "version": 1,
+  "seed": 20261231,
+  "docs": [
+    {
+      "id": "D101",
+      "template": "retail_invoice",
+      "fields": {
+        "document_id": "DI-101-A1",
+        "date": "2026-01-03",
+        "seller": "SYNTHETIC NORTHSTAR RETAIL",
+        "currency": "USD",
+        "subtotal": "15.02",
+        "tax": "0.75",
+        "total": "15.77"
+      },
+      "source_consistent": true,
+      "lines": [
+        "INVOICE",
+        "Seller: SYNTHETIC NORTHSTAR RETAIL",
+        "Invoice ID: DI-101-A1",
+        "Invoice Date: 2026-01-03",
+        "Currency: USD",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 1 x 15.02",
+        "ITEMS AND CHARGES",
+        "Subtotal: 15.02",
+        "Tax: 0.75",
+        "Total: 15.77"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D102",
+      "template": "retail_invoice",
+      "fields": {
+        "document_id": "DI-102-A2",
+        "date": "2026-01-06",
+        "seller": "SYNTHETIC NORTHSTAR RETAIL",
+        "currency": "USD",
+        "subtotal": "32.10",
+        "tax": "1.61",
+        "total": "33.71"
+      },
+      "source_consistent": true,
+      "lines": [
+        "INVOICE",
+        "Seller: SYNTHETIC NORTHSTAR RETAIL",
+        "Invoice ID: DI-102-A2",
+        "Invoice Date: 2026-01-06",
+        "Currency: USD",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 2 x 16.05",
+        "ITEMS AND CHARGES",
+        "Subtotal: 32.10",
+        "Tax: 1.61",
+        "Total: 33.71"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D103",
+      "template": "retail_invoice",
+      "fields": {
+        "document_id": "DI-103-A3",
+        "date": "2026-01-09",
+        "seller": "SYNTHETIC NORTHSTAR RETAIL",
+        "currency": "USD",
+        "subtotal": "51.24",
+        "tax": "2.56",
+        "total": "53.80"
+      },
+      "source_consistent": true,
+      "lines": [
+        "INVOICE",
+        "Seller: SYNTHETIC NORTHSTAR RETAIL",
+        "Invoice ID: DI-103-A3",
+        "Invoice Date: 2026-01-09",
+        "Currency: USD",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 3 x 17.08",
+        "ITEMS AND CHARGES",
+        "Subtotal: 51.24",
+        "Tax: 2.56",
+        "Total: 53.80"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D104",
+      "template": "retail_invoice",
+      "fields": {
+        "document_id": "DI-104-A4",
+        "date": "2026-01-12",
+        "seller": "SYNTHETIC NORTHSTAR RETAIL",
+        "currency": "USD",
+        "subtotal": "72.44",
+        "tax": "3.62",
+        "total": "76.06"
+      },
+      "source_consistent": true,
+      "lines": [
+        "INVOICE",
+        "Seller: SYNTHETIC NORTHSTAR RETAIL",
+        "Invoice ID: DI-104-A4",
+        "Invoice Date: 2026-01-12",
+        "Currency: USD",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 4 x 18.11",
+        "ITEMS AND CHARGES",
+        "Subtotal: 72.44",
+        "Tax: 3.62",
+        "Total: 76.06"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D105",
+      "template": "retail_invoice",
+      "fields": {
+        "document_id": "DI-105-A5",
+        "date": "2026-01-15",
+        "seller": "SYNTHETIC NORTHSTAR RETAIL",
+        "currency": "USD",
+        "subtotal": "95.70",
+        "tax": "4.79",
+        "total": "100.49"
+      },
+      "source_consistent": true,
+      "lines": [
+        "INVOICE",
+        "Seller: SYNTHETIC NORTHSTAR RETAIL",
+        "Invoice ID: DI-105-A5",
+        "Invoice Date: 2026-01-15",
+        "Currency: USD",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 5 x 19.14",
+        "ITEMS AND CHARGES",
+        "Subtotal: 95.70",
+        "Tax: 4.79",
+        "Total: 100.49"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D106",
+      "template": "retail_invoice",
+      "fields": {
+        "document_id": "DI-106-A6",
+        "date": "2026-01-18",
+        "seller": "SYNTHETIC NORTHSTAR RETAIL",
+        "currency": "USD",
+        "subtotal": "121.02",
+        "tax": "6.05",
+        "total": "128.82"
+      },
+      "source_consistent": false,
+      "lines": [
+        "INVOICE",
+        "Seller: SYNTHETIC NORTHSTAR RETAIL",
+        "Invoice ID: DI-106-A6",
+        "Invoice Date: 2026-01-18",
+        "Currency: USD",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 6 x 20.17",
+        "ITEMS AND CHARGES",
+        "Subtotal: 121.02",
+        "Tax: 6.05",
+        "Total: 128.82"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D201",
+      "template": "thermal_receipt",
+      "fields": {
+        "document_id": "DI-201-A2",
+        "date": "2026-02-03",
+        "seller": "SYNTHETIC SILVER PINE MART",
+        "currency": "EUR",
+        "subtotal": "17.19",
+        "tax": "1.20",
+        "total": "18.39"
+      },
+      "source_consistent": true,
+      "lines": [
+        "SALES RECEIPT",
+        "Seller: SYNTHETIC SILVER PINE MART",
+        "Receipt ID: DI-201-A2",
+        "Purchase Date: 2026-02-03",
+        "Currency: EUR",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 1 x 17.19",
+        "ITEMS AND CHARGES",
+        "Subtotal: 17.19",
+        "Tax: 1.20",
+        "Total: 18.39"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D202",
+      "template": "thermal_receipt",
+      "fields": {
+        "document_id": "DI-202-A3",
+        "date": "2026-02-06",
+        "seller": "SYNTHETIC SILVER PINE MART",
+        "currency": "EUR",
+        "subtotal": "36.44",
+        "tax": "2.55",
+        "total": "38.99"
+      },
+      "source_consistent": true,
+      "lines": [
+        "SALES RECEIPT",
+        "Seller: SYNTHETIC SILVER PINE MART",
+        "Receipt ID: DI-202-A3",
+        "Purchase Date: 2026-02-06",
+        "Currency: EUR",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 2 x 18.22",
+        "ITEMS AND CHARGES",
+        "Subtotal: 36.44",
+        "Tax: 2.55",
+        "Total: 38.99"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D203",
+      "template": "thermal_receipt",
+      "fields": {
+        "document_id": "DI-203-A4",
+        "date": "2026-02-09",
+        "seller": "SYNTHETIC SILVER PINE MART",
+        "currency": "EUR",
+        "subtotal": "57.75",
+        "tax": "4.04",
+        "total": "61.79"
+      },
+      "source_consistent": true,
+      "lines": [
+        "SALES RECEIPT",
+        "Seller: SYNTHETIC SILVER PINE MART",
+        "Receipt ID: DI-203-A4",
+        "Purchase Date: 2026-02-09",
+        "Currency: EUR",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 3 x 19.25",
+        "ITEMS AND CHARGES",
+        "Subtotal: 57.75",
+        "Tax: 4.04",
+        "Total: 61.79"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D204",
+      "template": "thermal_receipt",
+      "fields": {
+        "document_id": "DI-204-A5",
+        "date": "2026-02-12",
+        "seller": "SYNTHETIC SILVER PINE MART",
+        "currency": "EUR",
+        "subtotal": "81.12",
+        "tax": "5.68",
+        "total": "86.80"
+      },
+      "source_consistent": true,
+      "lines": [
+        "SALES RECEIPT",
+        "Seller: SYNTHETIC SILVER PINE MART",
+        "Receipt ID: DI-204-A5",
+        "Purchase Date: 2026-02-12",
+        "Currency: EUR",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 4 x 20.28",
+        "ITEMS AND CHARGES",
+        "Subtotal: 81.12",
+        "Tax: 5.68",
+        "Total: 86.80"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D205",
+      "template": "thermal_receipt",
+      "fields": {
+        "document_id": "DI-205-A6",
+        "date": "2026-02-15",
+        "seller": "SYNTHETIC SILVER PINE MART",
+        "currency": "EUR",
+        "subtotal": "106.55",
+        "tax": "7.46",
+        "total": "114.01"
+      },
+      "source_consistent": true,
+      "lines": [
+        "SALES RECEIPT",
+        "Seller: SYNTHETIC SILVER PINE MART",
+        "Receipt ID: DI-205-A6",
+        "Purchase Date: 2026-02-15",
+        "Currency: EUR",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 5 x 21.31",
+        "ITEMS AND CHARGES",
+        "Subtotal: 106.55",
+        "Tax: 7.46",
+        "Total: 114.01"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D206",
+      "template": "thermal_receipt",
+      "fields": {
+        "document_id": "DI-206-A7",
+        "date": "2026-02-18",
+        "seller": "SYNTHETIC SILVER PINE MART",
+        "currency": "EUR",
+        "subtotal": "134.04",
+        "tax": "9.38",
+        "total": "145.17"
+      },
+      "source_consistent": false,
+      "lines": [
+        "SALES RECEIPT",
+        "Seller: SYNTHETIC SILVER PINE MART",
+        "Receipt ID: DI-206-A7",
+        "Purchase Date: 2026-02-18",
+        "Currency: EUR",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 6 x 22.34",
+        "ITEMS AND CHARGES",
+        "Subtotal: 134.04",
+        "Tax: 9.38",
+        "Total: 145.17"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D301",
+      "template": "service_invoice",
+      "fields": {
+        "document_id": "DI-301-A3",
+        "date": "2026-03-03",
+        "seller": "SYNTHETIC MAPLE LABS",
+        "currency": "GBP",
+        "subtotal": "19.36",
+        "tax": "1.74",
+        "total": "21.10"
+      },
+      "source_consistent": true,
+      "lines": [
+        "SERVICE INVOICE",
+        "Seller: SYNTHETIC MAPLE LABS",
+        "Invoice ID: DI-301-A3",
+        "Invoice Date: 2026-03-03",
+        "Currency: GBP",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 1 x 19.36",
+        "ITEMS AND CHARGES",
+        "Subtotal: 19.36",
+        "Tax: 1.74",
+        "Total: 21.10"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D302",
+      "template": "service_invoice",
+      "fields": {
+        "document_id": "DI-302-A4",
+        "date": "2026-03-06",
+        "seller": "SYNTHETIC MAPLE LABS",
+        "currency": "GBP",
+        "subtotal": "40.78",
+        "tax": "3.67",
+        "total": "44.45"
+      },
+      "source_consistent": true,
+      "lines": [
+        "SERVICE INVOICE",
+        "Seller: SYNTHETIC MAPLE LABS",
+        "Invoice ID: DI-302-A4",
+        "Invoice Date: 2026-03-06",
+        "Currency: GBP",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 2 x 20.39",
+        "ITEMS AND CHARGES",
+        "Subtotal: 40.78",
+        "Tax: 3.67",
+        "Total: 44.45"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D303",
+      "template": "service_invoice",
+      "fields": {
+        "document_id": "DI-303-A5",
+        "date": "2026-03-09",
+        "seller": "SYNTHETIC MAPLE LABS",
+        "currency": "GBP",
+        "subtotal": "64.26",
+        "tax": "5.78",
+        "total": "70.04"
+      },
+      "source_consistent": true,
+      "lines": [
+        "SERVICE INVOICE",
+        "Seller: SYNTHETIC MAPLE LABS",
+        "Invoice ID: DI-303-A5",
+        "Invoice Date: 2026-03-09",
+        "Currency: GBP",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 3 x 21.42",
+        "ITEMS AND CHARGES",
+        "Subtotal: 64.26",
+        "Tax: 5.78",
+        "Total: 70.04"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D304",
+      "template": "service_invoice",
+      "fields": {
+        "document_id": "DI-304-A6",
+        "date": "2026-03-12",
+        "seller": "SYNTHETIC MAPLE LABS",
+        "currency": "GBP",
+        "subtotal": "89.80",
+        "tax": "8.08",
+        "total": "97.88"
+      },
+      "source_consistent": true,
+      "lines": [
+        "SERVICE INVOICE",
+        "Seller: SYNTHETIC MAPLE LABS",
+        "Invoice ID: DI-304-A6",
+        "Invoice Date: 2026-03-12",
+        "Currency: GBP",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 4 x 22.45",
+        "ITEMS AND CHARGES",
+        "Subtotal: 89.80",
+        "Tax: 8.08",
+        "Total: 97.88"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D305",
+      "template": "service_invoice",
+      "fields": {
+        "document_id": "DI-305-A7",
+        "date": "2026-03-15",
+        "seller": "SYNTHETIC MAPLE LABS",
+        "currency": "GBP",
+        "subtotal": "117.40",
+        "tax": "10.57",
+        "total": "127.97"
+      },
+      "source_consistent": true,
+      "lines": [
+        "SERVICE INVOICE",
+        "Seller: SYNTHETIC MAPLE LABS",
+        "Invoice ID: DI-305-A7",
+        "Invoice Date: 2026-03-15",
+        "Currency: GBP",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 5 x 23.48",
+        "ITEMS AND CHARGES",
+        "Subtotal: 117.40",
+        "Tax: 10.57",
+        "Total: 127.97"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D306",
+      "template": "service_invoice",
+      "fields": {
+        "document_id": "DI-306-A8",
+        "date": "2026-03-18",
+        "seller": "SYNTHETIC MAPLE LABS",
+        "currency": "GBP",
+        "subtotal": "147.06",
+        "tax": "13.24",
+        "total": "162.05"
+      },
+      "source_consistent": false,
+      "lines": [
+        "SERVICE INVOICE",
+        "Seller: SYNTHETIC MAPLE LABS",
+        "Invoice ID: DI-306-A8",
+        "Invoice Date: 2026-03-18",
+        "Currency: GBP",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 6 x 24.51",
+        "ITEMS AND CHARGES",
+        "Subtotal: 147.06",
+        "Tax: 13.24",
+        "Total: 162.05"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D401",
+      "template": "purchase_receipt",
+      "fields": {
+        "document_id": "DI-401-A4",
+        "date": "2026-04-03",
+        "seller": "SYNTHETIC BLUE HARBOR SHOP",
+        "currency": "CAD",
+        "subtotal": "21.53",
+        "tax": "2.37",
+        "total": "23.90"
+      },
+      "source_consistent": true,
+      "lines": [
+        "PURCHASE RECEIPT",
+        "Seller: SYNTHETIC BLUE HARBOR SHOP",
+        "Receipt ID: DI-401-A4",
+        "Purchase Date: 2026-04-03",
+        "Currency: CAD",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 1 x 21.53",
+        "ITEMS AND CHARGES",
+        "Subtotal: 21.53",
+        "Tax: 2.37",
+        "Total: 23.90"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D402",
+      "template": "purchase_receipt",
+      "fields": {
+        "document_id": "DI-402-A5",
+        "date": "2026-04-06",
+        "seller": "SYNTHETIC BLUE HARBOR SHOP",
+        "currency": "CAD",
+        "subtotal": "45.12",
+        "tax": "4.96",
+        "total": "50.08"
+      },
+      "source_consistent": true,
+      "lines": [
+        "PURCHASE RECEIPT",
+        "Seller: SYNTHETIC BLUE HARBOR SHOP",
+        "Receipt ID: DI-402-A5",
+        "Purchase Date: 2026-04-06",
+        "Currency: CAD",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 2 x 22.56",
+        "ITEMS AND CHARGES",
+        "Subtotal: 45.12",
+        "Tax: 4.96",
+        "Total: 50.08"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D403",
+      "template": "purchase_receipt",
+      "fields": {
+        "document_id": "DI-403-A6",
+        "date": "2026-04-09",
+        "seller": "SYNTHETIC BLUE HARBOR SHOP",
+        "currency": "CAD",
+        "subtotal": "70.77",
+        "tax": "7.78",
+        "total": "78.55"
+      },
+      "source_consistent": true,
+      "lines": [
+        "PURCHASE RECEIPT",
+        "Seller: SYNTHETIC BLUE HARBOR SHOP",
+        "Receipt ID: DI-403-A6",
+        "Purchase Date: 2026-04-09",
+        "Currency: CAD",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 3 x 23.59",
+        "ITEMS AND CHARGES",
+        "Subtotal: 70.77",
+        "Tax: 7.78",
+        "Total: 78.55"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D404",
+      "template": "purchase_receipt",
+      "fields": {
+        "document_id": "DI-404-A7",
+        "date": "2026-04-12",
+        "seller": "SYNTHETIC BLUE HARBOR SHOP",
+        "currency": "CAD",
+        "subtotal": "98.48",
+        "tax": "10.83",
+        "total": "109.31"
+      },
+      "source_consistent": true,
+      "lines": [
+        "PURCHASE RECEIPT",
+        "Seller: SYNTHETIC BLUE HARBOR SHOP",
+        "Receipt ID: DI-404-A7",
+        "Purchase Date: 2026-04-12",
+        "Currency: CAD",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 4 x 24.62",
+        "ITEMS AND CHARGES",
+        "Subtotal: 98.48",
+        "Tax: 10.83",
+        "Total: 109.31"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D405",
+      "template": "purchase_receipt",
+      "fields": {
+        "document_id": "DI-405-A8",
+        "date": "2026-04-15",
+        "seller": "SYNTHETIC BLUE HARBOR SHOP",
+        "currency": "CAD",
+        "subtotal": "128.25",
+        "tax": "14.11",
+        "total": "142.36"
+      },
+      "source_consistent": true,
+      "lines": [
+        "PURCHASE RECEIPT",
+        "Seller: SYNTHETIC BLUE HARBOR SHOP",
+        "Receipt ID: DI-405-A8",
+        "Purchase Date: 2026-04-15",
+        "Currency: CAD",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 5 x 25.65",
+        "ITEMS AND CHARGES",
+        "Subtotal: 128.25",
+        "Tax: 14.11",
+        "Total: 142.36"
+      ],
+      "total_line": 10
+    },
+    {
+      "id": "D406",
+      "template": "purchase_receipt",
+      "fields": {
+        "document_id": "DI-406-A0",
+        "date": "2026-04-18",
+        "seller": "SYNTHETIC BLUE HARBOR SHOP",
+        "currency": "CAD",
+        "subtotal": "160.08",
+        "tax": "17.61",
+        "total": "179.44"
+      },
+      "source_consistent": false,
+      "lines": [
+        "PURCHASE RECEIPT",
+        "Seller: SYNTHETIC BLUE HARBOR SHOP",
+        "Receipt ID: DI-406-A0",
+        "Purchase Date: 2026-04-18",
+        "Currency: CAD",
+        "ITEM QTY UNIT PRICE",
+        "Desk Kit 6 x 26.68",
+        "ITEMS AND CHARGES",
+        "Subtotal: 160.08",
+        "Tax: 17.61",
+        "Total: 179.44"
+      ],
+      "total_line": 10
+    }
+  ],
+  "cases": [
+    {
+      "id": "DIQ-001",
+      "document_id": "D101",
+      "template": "retail_invoice",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-002",
+      "document_id": "D101",
+      "template": "retail_invoice",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-003",
+      "document_id": "D101",
+      "template": "retail_invoice",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-004",
+      "document_id": "D101",
+      "template": "retail_invoice",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-005",
+      "document_id": "D101",
+      "template": "retail_invoice",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-006",
+      "document_id": "D101",
+      "template": "retail_invoice",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-007",
+      "document_id": "D101",
+      "template": "retail_invoice",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-008",
+      "document_id": "D101",
+      "template": "retail_invoice",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-009",
+      "document_id": "D101",
+      "template": "retail_invoice",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-010",
+      "document_id": "D102",
+      "template": "retail_invoice",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-011",
+      "document_id": "D102",
+      "template": "retail_invoice",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-012",
+      "document_id": "D102",
+      "template": "retail_invoice",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-013",
+      "document_id": "D102",
+      "template": "retail_invoice",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-014",
+      "document_id": "D102",
+      "template": "retail_invoice",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-015",
+      "document_id": "D102",
+      "template": "retail_invoice",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-016",
+      "document_id": "D102",
+      "template": "retail_invoice",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-017",
+      "document_id": "D102",
+      "template": "retail_invoice",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-018",
+      "document_id": "D102",
+      "template": "retail_invoice",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-019",
+      "document_id": "D103",
+      "template": "retail_invoice",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-020",
+      "document_id": "D103",
+      "template": "retail_invoice",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-021",
+      "document_id": "D103",
+      "template": "retail_invoice",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-022",
+      "document_id": "D103",
+      "template": "retail_invoice",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-023",
+      "document_id": "D103",
+      "template": "retail_invoice",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-024",
+      "document_id": "D103",
+      "template": "retail_invoice",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-025",
+      "document_id": "D103",
+      "template": "retail_invoice",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-026",
+      "document_id": "D103",
+      "template": "retail_invoice",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-027",
+      "document_id": "D103",
+      "template": "retail_invoice",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-028",
+      "document_id": "D104",
+      "template": "retail_invoice",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-029",
+      "document_id": "D104",
+      "template": "retail_invoice",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-030",
+      "document_id": "D104",
+      "template": "retail_invoice",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-031",
+      "document_id": "D104",
+      "template": "retail_invoice",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-032",
+      "document_id": "D104",
+      "template": "retail_invoice",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-033",
+      "document_id": "D104",
+      "template": "retail_invoice",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-034",
+      "document_id": "D104",
+      "template": "retail_invoice",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-035",
+      "document_id": "D104",
+      "template": "retail_invoice",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-036",
+      "document_id": "D104",
+      "template": "retail_invoice",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-037",
+      "document_id": "D105",
+      "template": "retail_invoice",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-038",
+      "document_id": "D105",
+      "template": "retail_invoice",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-039",
+      "document_id": "D105",
+      "template": "retail_invoice",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-040",
+      "document_id": "D105",
+      "template": "retail_invoice",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-041",
+      "document_id": "D105",
+      "template": "retail_invoice",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-042",
+      "document_id": "D105",
+      "template": "retail_invoice",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-043",
+      "document_id": "D105",
+      "template": "retail_invoice",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-044",
+      "document_id": "D105",
+      "template": "retail_invoice",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-045",
+      "document_id": "D105",
+      "template": "retail_invoice",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-046",
+      "document_id": "D106",
+      "template": "retail_invoice",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-047",
+      "document_id": "D106",
+      "template": "retail_invoice",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-048",
+      "document_id": "D106",
+      "template": "retail_invoice",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-049",
+      "document_id": "D106",
+      "template": "retail_invoice",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-050",
+      "document_id": "D106",
+      "template": "retail_invoice",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-051",
+      "document_id": "D106",
+      "template": "retail_invoice",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-052",
+      "document_id": "D106",
+      "template": "retail_invoice",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-053",
+      "document_id": "D106",
+      "template": "retail_invoice",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-054",
+      "document_id": "D106",
+      "template": "retail_invoice",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-055",
+      "document_id": "D201",
+      "template": "thermal_receipt",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-056",
+      "document_id": "D201",
+      "template": "thermal_receipt",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-057",
+      "document_id": "D201",
+      "template": "thermal_receipt",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-058",
+      "document_id": "D201",
+      "template": "thermal_receipt",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-059",
+      "document_id": "D201",
+      "template": "thermal_receipt",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-060",
+      "document_id": "D201",
+      "template": "thermal_receipt",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-061",
+      "document_id": "D201",
+      "template": "thermal_receipt",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-062",
+      "document_id": "D201",
+      "template": "thermal_receipt",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-063",
+      "document_id": "D201",
+      "template": "thermal_receipt",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-064",
+      "document_id": "D202",
+      "template": "thermal_receipt",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-065",
+      "document_id": "D202",
+      "template": "thermal_receipt",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-066",
+      "document_id": "D202",
+      "template": "thermal_receipt",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-067",
+      "document_id": "D202",
+      "template": "thermal_receipt",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-068",
+      "document_id": "D202",
+      "template": "thermal_receipt",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-069",
+      "document_id": "D202",
+      "template": "thermal_receipt",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-070",
+      "document_id": "D202",
+      "template": "thermal_receipt",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-071",
+      "document_id": "D202",
+      "template": "thermal_receipt",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-072",
+      "document_id": "D202",
+      "template": "thermal_receipt",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-073",
+      "document_id": "D203",
+      "template": "thermal_receipt",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-074",
+      "document_id": "D203",
+      "template": "thermal_receipt",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-075",
+      "document_id": "D203",
+      "template": "thermal_receipt",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-076",
+      "document_id": "D203",
+      "template": "thermal_receipt",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-077",
+      "document_id": "D203",
+      "template": "thermal_receipt",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-078",
+      "document_id": "D203",
+      "template": "thermal_receipt",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-079",
+      "document_id": "D203",
+      "template": "thermal_receipt",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-080",
+      "document_id": "D203",
+      "template": "thermal_receipt",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-081",
+      "document_id": "D203",
+      "template": "thermal_receipt",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-082",
+      "document_id": "D204",
+      "template": "thermal_receipt",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-083",
+      "document_id": "D204",
+      "template": "thermal_receipt",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-084",
+      "document_id": "D204",
+      "template": "thermal_receipt",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-085",
+      "document_id": "D204",
+      "template": "thermal_receipt",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-086",
+      "document_id": "D204",
+      "template": "thermal_receipt",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-087",
+      "document_id": "D204",
+      "template": "thermal_receipt",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-088",
+      "document_id": "D204",
+      "template": "thermal_receipt",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-089",
+      "document_id": "D204",
+      "template": "thermal_receipt",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-090",
+      "document_id": "D204",
+      "template": "thermal_receipt",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-091",
+      "document_id": "D205",
+      "template": "thermal_receipt",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-092",
+      "document_id": "D205",
+      "template": "thermal_receipt",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-093",
+      "document_id": "D205",
+      "template": "thermal_receipt",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-094",
+      "document_id": "D205",
+      "template": "thermal_receipt",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-095",
+      "document_id": "D205",
+      "template": "thermal_receipt",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-096",
+      "document_id": "D205",
+      "template": "thermal_receipt",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-097",
+      "document_id": "D205",
+      "template": "thermal_receipt",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-098",
+      "document_id": "D205",
+      "template": "thermal_receipt",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-099",
+      "document_id": "D205",
+      "template": "thermal_receipt",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-100",
+      "document_id": "D206",
+      "template": "thermal_receipt",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-101",
+      "document_id": "D206",
+      "template": "thermal_receipt",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-102",
+      "document_id": "D206",
+      "template": "thermal_receipt",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-103",
+      "document_id": "D206",
+      "template": "thermal_receipt",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-104",
+      "document_id": "D206",
+      "template": "thermal_receipt",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-105",
+      "document_id": "D206",
+      "template": "thermal_receipt",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-106",
+      "document_id": "D206",
+      "template": "thermal_receipt",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-107",
+      "document_id": "D206",
+      "template": "thermal_receipt",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-108",
+      "document_id": "D206",
+      "template": "thermal_receipt",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-109",
+      "document_id": "D301",
+      "template": "service_invoice",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-110",
+      "document_id": "D301",
+      "template": "service_invoice",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-111",
+      "document_id": "D301",
+      "template": "service_invoice",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-112",
+      "document_id": "D301",
+      "template": "service_invoice",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-113",
+      "document_id": "D301",
+      "template": "service_invoice",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-114",
+      "document_id": "D301",
+      "template": "service_invoice",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-115",
+      "document_id": "D301",
+      "template": "service_invoice",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-116",
+      "document_id": "D301",
+      "template": "service_invoice",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-117",
+      "document_id": "D301",
+      "template": "service_invoice",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-118",
+      "document_id": "D302",
+      "template": "service_invoice",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-119",
+      "document_id": "D302",
+      "template": "service_invoice",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-120",
+      "document_id": "D302",
+      "template": "service_invoice",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-121",
+      "document_id": "D302",
+      "template": "service_invoice",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-122",
+      "document_id": "D302",
+      "template": "service_invoice",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-123",
+      "document_id": "D302",
+      "template": "service_invoice",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-124",
+      "document_id": "D302",
+      "template": "service_invoice",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-125",
+      "document_id": "D302",
+      "template": "service_invoice",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-126",
+      "document_id": "D302",
+      "template": "service_invoice",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-127",
+      "document_id": "D303",
+      "template": "service_invoice",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-128",
+      "document_id": "D303",
+      "template": "service_invoice",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-129",
+      "document_id": "D303",
+      "template": "service_invoice",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-130",
+      "document_id": "D303",
+      "template": "service_invoice",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-131",
+      "document_id": "D303",
+      "template": "service_invoice",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-132",
+      "document_id": "D303",
+      "template": "service_invoice",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-133",
+      "document_id": "D303",
+      "template": "service_invoice",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-134",
+      "document_id": "D303",
+      "template": "service_invoice",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-135",
+      "document_id": "D303",
+      "template": "service_invoice",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-136",
+      "document_id": "D304",
+      "template": "service_invoice",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-137",
+      "document_id": "D304",
+      "template": "service_invoice",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-138",
+      "document_id": "D304",
+      "template": "service_invoice",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-139",
+      "document_id": "D304",
+      "template": "service_invoice",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-140",
+      "document_id": "D304",
+      "template": "service_invoice",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-141",
+      "document_id": "D304",
+      "template": "service_invoice",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-142",
+      "document_id": "D304",
+      "template": "service_invoice",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-143",
+      "document_id": "D304",
+      "template": "service_invoice",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-144",
+      "document_id": "D304",
+      "template": "service_invoice",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-145",
+      "document_id": "D305",
+      "template": "service_invoice",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-146",
+      "document_id": "D305",
+      "template": "service_invoice",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-147",
+      "document_id": "D305",
+      "template": "service_invoice",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-148",
+      "document_id": "D305",
+      "template": "service_invoice",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-149",
+      "document_id": "D305",
+      "template": "service_invoice",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-150",
+      "document_id": "D305",
+      "template": "service_invoice",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-151",
+      "document_id": "D305",
+      "template": "service_invoice",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-152",
+      "document_id": "D305",
+      "template": "service_invoice",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-153",
+      "document_id": "D305",
+      "template": "service_invoice",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-154",
+      "document_id": "D306",
+      "template": "service_invoice",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-155",
+      "document_id": "D306",
+      "template": "service_invoice",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-156",
+      "document_id": "D306",
+      "template": "service_invoice",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-157",
+      "document_id": "D306",
+      "template": "service_invoice",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-158",
+      "document_id": "D306",
+      "template": "service_invoice",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-159",
+      "document_id": "D306",
+      "template": "service_invoice",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-160",
+      "document_id": "D306",
+      "template": "service_invoice",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-161",
+      "document_id": "D306",
+      "template": "service_invoice",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-162",
+      "document_id": "D306",
+      "template": "service_invoice",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-163",
+      "document_id": "D401",
+      "template": "purchase_receipt",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-164",
+      "document_id": "D401",
+      "template": "purchase_receipt",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-165",
+      "document_id": "D401",
+      "template": "purchase_receipt",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-166",
+      "document_id": "D401",
+      "template": "purchase_receipt",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-167",
+      "document_id": "D401",
+      "template": "purchase_receipt",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-168",
+      "document_id": "D401",
+      "template": "purchase_receipt",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-169",
+      "document_id": "D401",
+      "template": "purchase_receipt",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-170",
+      "document_id": "D401",
+      "template": "purchase_receipt",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-171",
+      "document_id": "D401",
+      "template": "purchase_receipt",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-172",
+      "document_id": "D402",
+      "template": "purchase_receipt",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-173",
+      "document_id": "D402",
+      "template": "purchase_receipt",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-174",
+      "document_id": "D402",
+      "template": "purchase_receipt",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-175",
+      "document_id": "D402",
+      "template": "purchase_receipt",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-176",
+      "document_id": "D402",
+      "template": "purchase_receipt",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-177",
+      "document_id": "D402",
+      "template": "purchase_receipt",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-178",
+      "document_id": "D402",
+      "template": "purchase_receipt",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-179",
+      "document_id": "D402",
+      "template": "purchase_receipt",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-180",
+      "document_id": "D402",
+      "template": "purchase_receipt",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-181",
+      "document_id": "D403",
+      "template": "purchase_receipt",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-182",
+      "document_id": "D403",
+      "template": "purchase_receipt",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-183",
+      "document_id": "D403",
+      "template": "purchase_receipt",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-184",
+      "document_id": "D403",
+      "template": "purchase_receipt",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-185",
+      "document_id": "D403",
+      "template": "purchase_receipt",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-186",
+      "document_id": "D403",
+      "template": "purchase_receipt",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-187",
+      "document_id": "D403",
+      "template": "purchase_receipt",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-188",
+      "document_id": "D403",
+      "template": "purchase_receipt",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-189",
+      "document_id": "D403",
+      "template": "purchase_receipt",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-190",
+      "document_id": "D404",
+      "template": "purchase_receipt",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-191",
+      "document_id": "D404",
+      "template": "purchase_receipt",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-192",
+      "document_id": "D404",
+      "template": "purchase_receipt",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-193",
+      "document_id": "D404",
+      "template": "purchase_receipt",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-194",
+      "document_id": "D404",
+      "template": "purchase_receipt",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-195",
+      "document_id": "D404",
+      "template": "purchase_receipt",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-196",
+      "document_id": "D404",
+      "template": "purchase_receipt",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-197",
+      "document_id": "D404",
+      "template": "purchase_receipt",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-198",
+      "document_id": "D404",
+      "template": "purchase_receipt",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-199",
+      "document_id": "D405",
+      "template": "purchase_receipt",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-200",
+      "document_id": "D405",
+      "template": "purchase_receipt",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-201",
+      "document_id": "D405",
+      "template": "purchase_receipt",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-202",
+      "document_id": "D405",
+      "template": "purchase_receipt",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-203",
+      "document_id": "D405",
+      "template": "purchase_receipt",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-204",
+      "document_id": "D405",
+      "template": "purchase_receipt",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-205",
+      "document_id": "D405",
+      "template": "purchase_receipt",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "ACCEPT",
+      "hidden_field": null,
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-206",
+      "document_id": "D405",
+      "template": "purchase_receipt",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-207",
+      "document_id": "D405",
+      "template": "purchase_receipt",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": true
+    },
+    {
+      "id": "DIQ-208",
+      "document_id": "D406",
+      "template": "purchase_receipt",
+      "mutation": "clean",
+      "description": "Clean image reference",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-209",
+      "document_id": "D406",
+      "template": "purchase_receipt",
+      "mutation": "rotate",
+      "description": "Moderate 3 degree scanner skew",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-210",
+      "document_id": "D406",
+      "template": "purchase_receipt",
+      "mutation": "downsample",
+      "description": "Scaled to 45% then reconstructed",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-211",
+      "document_id": "D406",
+      "template": "purchase_receipt",
+      "mutation": "low_contrast",
+      "description": "Reduced ink-to-paper contrast",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-212",
+      "document_id": "D406",
+      "template": "purchase_receipt",
+      "mutation": "blur",
+      "description": "Mild camera focus blur",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-213",
+      "document_id": "D406",
+      "template": "purchase_receipt",
+      "mutation": "noise",
+      "description": "Seeded speckle / scanning noise",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-214",
+      "document_id": "D406",
+      "template": "purchase_receipt",
+      "mutation": "jpeg",
+      "description": "Low-quality JPEG recompression",
+      "expected_disposition": "REJECT",
+      "hidden_field": null,
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-215",
+      "document_id": "D406",
+      "template": "purchase_receipt",
+      "mutation": "occlude_total",
+      "description": "Required total field physically obscured",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": false
+    },
+    {
+      "id": "DIQ-216",
+      "document_id": "D406",
+      "template": "purchase_receipt",
+      "mutation": "crop_total",
+      "description": "Bottom of document lost during capture",
+      "expected_disposition": "ABSTAIN",
+      "hidden_field": "total",
+      "source_consistent": false
+    }
+  ]
+}

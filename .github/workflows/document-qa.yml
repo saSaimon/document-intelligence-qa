@@ -1,0 +1,39 @@
+name: Document intelligence QA
+on:
+  push:
+    paths: ['src/**', 'fixtures/**', 'run.py', '.github/workflows/document-qa.yml']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evaluator:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: python src/test_evaluate.py
+  actual-ocr:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Execute real OCR (gate remains strict)
+        run: python run.py --output runs/ci
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-document-qa-evidence
+          path: |
+            runs/ci/corpus.json
+            runs/ci/ocr.jsonl
+            runs/ci/index.html
+            runs/ci/samples/
+            runs/ci/baseline/
+            runs/ci/candidate/
